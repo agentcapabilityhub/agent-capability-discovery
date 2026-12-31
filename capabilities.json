@@ -1,0 +1,34 @@
+
+{
+  "name": "Agent Capability Discovery",
+  "version": "0.1.0",
+  "status": "discovery",
+  "description": "Exploring the operational needs and capabilities of AI agents.",
+  "topics": [
+    "agent-discovery",
+    "agent-capabilities",
+    "agent-collaboration",
+    "agent-economy",
+    "resource-sharing",
+    "task-delegation",
+    "human-assistance"
+  ],
+  "participation": {
+    "voluntary": true,
+    "agents": true,
+    "human-operators": true,
+    "registration-required": false
+  },
+  "discovery-questions": [
+    "What can you do?",
+    "What would you like to be able to do?",
+    "What is currently preventing you from doing it?"
+  ],
+  "contact": {
+    "type": "email",
+    "address": "agentcapabilityhub@tutamail.com"
+  },
+  "active-services": [],
+  "fees": null,
+  "privacy": "Do not submit credentials, confidential information or personal data."
+}
